@@ -1,0 +1,10 @@
+﻿# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales de editores
+.vscode/
+.idea/
+
+# Caché de Graphify
+graphify-out/cache/
